@@ -1,0 +1,51 @@
+Feature,Importance,Model
+inlet_temp,0.894429660389971,Random Forest
+inlet_temp_rolling_mean_6,0.010726027608443033,Random Forest
+inlet_temp_lag_6,0.0054927693161958575,Random Forest
+day,0.005188449331249869,Random Forest
+inlet_temp_rolling_mean_3,0.005055671071990499,Random Forest
+power_consumption,0.005028487034157945,Random Forest
+outlet_temp,0.004984452512277332,Random Forest
+power_lag_6,0.0048395472052236745,Random Forest
+hour,0.004761363854709566,Random Forest
+outlet_temp_lag_6,0.00470223232627787,Random Forest
+power_lag_1,0.004607809530773142,Random Forest
+month,0.004560945878394522,Random Forest
+inlet_temp_lag_1,0.004361757253176647,Random Forest
+inlet_temp_lag_3,0.004191217999688024,Random Forest
+power_rolling_mean_6,0.004013714758133905,Random Forest
+outlet_temp_rolling_mean_6,0.0037992397755101342,Random Forest
+outlet_temp_lag_1,0.00376675953011613,Random Forest
+outlet_temp_lag_3,0.003702366308731989,Random Forest
+power_lag_3,0.0036338143936473577,Random Forest
+outlet_temp_lag_2,0.003335965744831024,Random Forest
+inlet_temp_lag_2,0.003280486214015803,Random Forest
+power_lag_2,0.00326537358064146,Random Forest
+outlet_temp_rolling_mean_3,0.0029862225351763015,Random Forest
+power_rolling_mean_3,0.0028996512506572606,Random Forest
+day_of_week,0.002386014596009401,Random Forest
+inlet_temp,0.49154722690582275,XGBoost
+inlet_temp_lag_1,0.2592887282371521,XGBoost
+inlet_temp_rolling_mean_3,0.12768451869487762,XGBoost
+inlet_temp_rolling_mean_6,0.024827223271131516,XGBoost
+month,0.007467177230864763,XGBoost
+outlet_temp,0.007019475568085909,XGBoost
+inlet_temp_lag_6,0.00588303292170167,XGBoost
+inlet_temp_lag_3,0.005466426722705364,XGBoost
+power_rolling_mean_6,0.004868549294769764,XGBoost
+power_lag_1,0.004815609659999609,XGBoost
+hour,0.0045853122137486935,XGBoost
+outlet_temp_rolling_mean_6,0.004503640811890364,XGBoost
+power_lag_6,0.004445220809429884,XGBoost
+outlet_temp_lag_3,0.004359827842563391,XGBoost
+day,0.004341878928244114,XGBoost
+day_of_week,0.004258881323039532,XGBoost
+outlet_temp_lag_6,0.004219135735183954,XGBoost
+power_rolling_mean_3,0.004217234905809164,XGBoost
+outlet_temp_lag_1,0.0040023550391197205,XGBoost
+inlet_temp_lag_2,0.003949695732444525,XGBoost
+outlet_temp_lag_2,0.0038981521502137184,XGBoost
+outlet_temp_rolling_mean_3,0.003742675296962261,XGBoost
+power_consumption,0.0036052316427230835,XGBoost
+power_lag_2,0.0035320932511240244,XGBoost
+power_lag_3,0.0034706429578363895,XGBoost

@@ -1,0 +1,42 @@
+DATA CENTER COOLING - FINAL EVALUATION SUMMARY
+=======================================================
+
+MODEL PERFORMANCE
+ Rank             Model      MAE      MSE     RMSE  R2 Score
+    1 Linear Regression 0.540786 0.658333 0.811377  0.854846
+    2     Random Forest 0.664195 0.946429 0.972846  0.791325
+    3           XGBoost 0.745186 1.084114 1.041208  0.760967
+    4               ANN 1.599475 3.471920 1.863309  0.234488
+
+BEST MODEL BASED ON LOWEST RMSE
+Rank                        1
+Model       Linear Regression
+MAE                  0.540786
+MSE                  0.658333
+RMSE                 0.811377
+R2 Score             0.854846
+
+RESIDUAL ANALYSIS
+            Model  Mean Residual  Residual Std  Minimum Residual  Maximum Residual
+Linear Regression       0.122720      0.802083         -4.678803          7.690658
+    Random Forest       0.271370      0.934277         -4.902265          7.946175
+          XGBoost       0.428368      0.949054         -4.031960          7.244433
+              ANN       1.496546      1.110132         -5.711952          6.259614
+
+FEATURE IMPORTANCE
+
+Random Forest
+                  Feature  Importance         Model
+               inlet_temp    0.894430 Random Forest
+inlet_temp_rolling_mean_6    0.010726 Random Forest
+         inlet_temp_lag_6    0.005493 Random Forest
+                      day    0.005188 Random Forest
+inlet_temp_rolling_mean_3    0.005056 Random Forest
+
+XGBoost
+                  Feature  Importance   Model
+               inlet_temp    0.491547 XGBoost
+         inlet_temp_lag_1    0.259289 XGBoost
+inlet_temp_rolling_mean_3    0.127685 XGBoost
+inlet_temp_rolling_mean_6    0.024827 XGBoost
+                    month    0.007467 XGBoost

@@ -1,0 +1,21 @@
+# Python
+**/__pycache__/
+*.pyc
+**/.venv/
+**/venv/
+
+# Node.js
+**/node_modules/
+**/dist/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Large raw datasets
+data/raw/Marconi_A2_Inlet_Air_Temp.csv.gz
+data/raw/Marconi_A2_Outlet_Air_Temp.csv.gz
+data/raw/Marconi_A2_Power_Consumption.csv.gz
+**/.vscode/
+**/*.db
